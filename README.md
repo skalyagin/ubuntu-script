@@ -1,1 +1,4 @@
 # ubuntu-script
+
+srv-status
+
